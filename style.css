@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background-color: #FAF7F5;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.nav-right a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.nav-right a:hover { color: #FF385C; }
+
+/* PROFILE CARD */
+.profile-card {
+    width: 75%;
+    max-width: 950px;
+    margin: 60px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.profile-info h1 {
+    margin-top: 0;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.profile-info p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* BUTTONS */
+.btn, .btn-outline {
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-right: 12px;
+}
+
+.btn {
+    background: #FF385C;
+    color: white;
+}
+.btn:hover { background: #e73557; }
+
+.btn-outline {
+    border: 1.5px solid #FF385C;
+    color: #FF385C;
+}
+.btn-outline:hover {
+    background: #FFF4F6;
+}
+
+.btn-outline {
+    border: 1.5px solid #FF385C;
+    color: #FF385C;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+
+.contact-note {
+    font-size: 14px;
+    color: #777;
+    margin-top: 12px;
+    margin-left: 4px;
+}
+
+.contact-note .email {
+    font-weight: 600;
+    color: #555;
+}
+
+
+/* PROJECT SECTION */
+.projects-section {
+    width: 75%;
+    max-width: 950px;
+    margin: 40px auto 70px;
+}
+
+.projects-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 20px;
+}
+
+.project-thumb {
+    width: 150px;
+    height: 110px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+.project-card a { color: #FF385C; }
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    margin-top: 40px;
+}
